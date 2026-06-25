@@ -1,0 +1,4 @@
+playwright
+ollama
+beautifulsoup4
+requests
